@@ -1645,9 +1645,12 @@ class ActivityTableApp(QMainWindow):
             font=dict(size=12)
         )
 
-        # Convert the Plotly figure to HTML and display it in the QWebEngineView
-        html = fig.to_html(include_plotlyjs='cdn')
+        # Convert the Plotly figure to self-contained HTML
+        html = fig.to_html(full_html=True, include_plotlyjs=True)
+
+        # Display it in the QWebEngineView
         self.risk_web_view.setHtml(html)
+    
 
     def show_context_menu(self, position):
         menu = QMenu()

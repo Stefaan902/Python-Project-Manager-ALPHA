@@ -53,7 +53,6 @@ def draw_gantt(scene, tasks):
         scene.addItem(end_label)
 
 
-
 def drawGanttChart():
     
     tasks = [
